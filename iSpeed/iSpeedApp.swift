@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct iSpeedApp: App {
@@ -13,5 +14,6 @@ struct iSpeedApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: TrainingSession.self)
     }
 }
